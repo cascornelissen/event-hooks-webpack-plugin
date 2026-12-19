@@ -49,8 +49,8 @@
         "@onefinity/eslint-config": "^4.6.0",
         "@types/node": "^26.6.11",
         "husky": "^9.1.7",
-        "rimraf": "^6.1.4",
-        "tsx": "^4.23.15",
+        "rimraf": "^6.1.5",
+        "tsx": "^4.23.16",
         "typescript": "^6.0.3",
         "webpack-cli": "^7.3.3"
     },
